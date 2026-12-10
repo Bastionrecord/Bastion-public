@@ -1,0 +1,29 @@
+{
+  "library": "Bastion",
+  "date": "2026-12-10",
+  "delivery": "T+1 (each day's closing state, published one day later)",
+  "latest_seal": {
+    "date": "2026-12-10",
+    "day_hash": "54b9734ae3f96a0c73bdcc70f292c3b1226ad434b2f940da73b4182a769661de",
+    "manifest_sha256": "d6c96d8571e83a5cf750615c395dc739496e4657b0b3852c9c811e661c1b8195",
+    "previous_day_hash": "0a740a011fd0640d6a8a8e3a3c65e34955d9de81721131251bcccb16ecb78fd5",
+    "sealed_at": "2026-12-10T00:20:42.293187+00:00"
+  },
+  "days_sealed": 3,
+  "first_day": "2026-12-08",
+  "networks_count": 9,
+  "networks": [
+    "Ethereum",
+    "Arbitrum One",
+    "OP Mainnet",
+    "Base",
+    "BNB Chain",
+    "Polygon",
+    "Solana",
+    "Sui",
+    "Bitcoin"
+  ],
+  "assets_count": 20,
+  "contracts_count": 185,
+  "updated_at": "2026-12-10T11:30:14+00:00"
+}
