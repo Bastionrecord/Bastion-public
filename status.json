@@ -1,17 +1,17 @@
 {
   "library": "Bastion",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "delivery": "T+1 (each day's closing state, published one day later)",
   "latest_seal": {
-    "date": "2026-12-10",
-    "day_hash": "54b9734ae3f96a0c73bdcc70f292c3b1226ad434b2f940da73b4182a769661de",
-    "manifest_sha256": "d6c96d8571e83a5cf750615c395dc739496e4657b0b3852c9c811e661c1b8195",
-    "previous_day_hash": "0a740a011fd0640d6a8a8e3a3c65e34955d9de81721131251bcccb16ecb78fd5",
-    "sealed_at": "2026-12-10T00:20:42.293187+00:00"
+    "date": "2026-12-11",
+    "day_hash": "3e0e22ca73a6df18d6ce29255bd58122bc81e83c11fc11ae6ff1947abe2072e6",
+    "manifest_sha256": "9b4f5787181a968c33e8b8cb9e79a6ab87400bb8077bb68bf8630b01f11ff116",
+    "previous_day_hash": "54b9734ae3f96a0c73bdcc70f292c3b1226ad434b2f940da73b4182a769661de",
+    "sealed_at": "2026-12-11T01:07:47.895891+00:00"
   },
-  "days_sealed": 3,
+  "days_sealed": 4,
   "first_day": "2026-12-08",
-  "networks_count": 9,
+  "networks_count": 17,
   "networks": [
     "Ethereum",
     "Arbitrum One",
@@ -19,11 +19,19 @@
     "Base",
     "BNB Chain",
     "Polygon",
+    "Avalanche",
+    "Linea",
+    "Unichain",
+    "Ink",
+    "X Layer",
+    "HyperEVM",
+    "Mode",
+    "World Chain",
     "Solana",
     "Sui",
     "Bitcoin"
   ],
   "assets_count": 20,
-  "contracts_count": 185,
-  "updated_at": "2026-12-10T11:30:14+00:00"
+  "contracts_count": 235,
+  "updated_at": "2026-12-11T08:15:42+00:00"
 }
