@@ -3,6 +3,7 @@
 **Bastion** is a sealed, point-in-time data library on how every bridged and wrapped asset is protected:
 who verifies it, who controls it and how much backing there is, date by date.
 More at [bastionrecord.com](https://bastionrecord.com).
+Bastion is a product of [EMERGE](https://emergedatagroup.com).
 
 This repository holds only what anyone needs to check that our record is never rewritten.
 It contains no data from the library itself.

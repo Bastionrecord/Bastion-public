@@ -1,15 +1,15 @@
 {
   "library": "Bastion",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "delivery": "T+1 (each day's closing state, published one day later)",
   "latest_seal": {
-    "date": "2026-12-16",
-    "day_hash": "847f846bf6559217165da1f669975a99a9e9eded7da8f4b9c60f4456ad4ed671",
-    "manifest_sha256": "c1a75b265908798f885cdd170a7495d4dd8cbd471515373e1b33aff808fd826b",
-    "previous_day_hash": "9f440b04f431000f26f958b4910c8f6f29823eccbf255075b5885fa0b66c3463",
-    "sealed_at": "2026-12-16T01:58:44.980333+00:00"
+    "date": "2026-12-17",
+    "day_hash": "32fc929fc136c7dedd48533edae45ca8b071bfdbe11cda818360faa1bd32908a",
+    "manifest_sha256": "ae7238ed117f40a290c73689e5bb5f256ce049785aa40c075d0e69d2fb186a07",
+    "previous_day_hash": "847f846bf6559217165da1f669975a99a9e9eded7da8f4b9c60f4456ad4ed671",
+    "sealed_at": "2026-12-17T01:07:48.977384+00:00"
   },
-  "days_sealed": 9,
+  "days_sealed": 10,
   "first_day": "2026-12-08",
   "networks_count": 17,
   "networks": [
@@ -33,5 +33,5 @@
   ],
   "assets_count": 20,
   "contracts_count": 235,
-  "updated_at": "2026-12-16T01:58:49+00:00"
+  "updated_at": "2026-12-17T01:07:53+00:00"
 }
