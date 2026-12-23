@@ -1,0 +1,184 @@
+{
+ "schema": "bastion.test_vectors.v1",
+ "note": "Everything here is invented and signed with a TEST key. It is not Bastion's record or Bastion's key.",
+ "test_root_fingerprint": "c664a962c21c17474a2381078d7d3c9eb6cb4a596b2a212ecc6d7d6f9636879c",
+ "cases": [
+  {
+   "name": "valid record",
+   "expect": "valid",
+   "cut": "cut/date=2001-01-03",
+   "proof": "proof.json",
+   "message": "Merkle root of 9 rows"
+  },
+  {
+   "name": "Merkle root changed in the chain",
+   "expect": "invalid",
+   "patch": [
+    {
+     "op": "set_line_field",
+     "file": "seals/chain.jsonl",
+     "line": 2,
+     "pointer": [
+      "merkle",
+      "raiz_corte"
+     ],
+     "value": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "message": "Ed25519 part invalid"
+  },
+  {
+   "name": "SLH-DSA signature altered",
+   "expect": "invalid",
+   "patch": [
+    {
+     "op": "flip_b64",
+     "file": "seals/signatures/2001-01-03.json",
+     "pointer": [
+      "firma",
+      "slh_dsa"
+     ],
+     "byte": 100
+    }
+   ],
+   "message": "SLH-DSA part invalid"
+  },
+  {
+   "name": "Ed25519 signature altered",
+   "expect": "invalid",
+   "patch": [
+    {
+     "op": "flip_hex",
+     "file": "seals/signatures/2001-01-03.json",
+     "pointer": [
+      "firma",
+      "ed25519"
+     ],
+     "byte": 5
+    }
+   ],
+   "message": "Ed25519 part invalid"
+  },
+  {
+   "name": "root key replaced by another key",
+   "expect": "invalid",
+   "patch": [
+    {
+     "op": "replace_file",
+     "file": "keys/root.json",
+     "from": "extra/attacker_root.json"
+    }
+   ],
+   "message": "fingerprint differs"
+  },
+  {
+   "name": "data row changed, manifest rewritten to match",
+   "expect": "invalid",
+   "cut": "cut/date=2001-01-03",
+   "patch": [
+    {
+     "op": "set_line_field",
+     "file": "cut/date=2001-01-03/v2/filas.jsonl",
+     "line": 3,
+     "pointer": [
+      "value"
+     ],
+     "value": "999"
+    },
+    {
+     "op": "rehash_manifest",
+     "file": "cut/date=2001-01-03/manifest.json",
+     "entry": "v2/filas.jsonl"
+    }
+   ],
+   "message": "manifest does not match the seal"
+  },
+  {
+   "name": "data file changed",
+   "expect": "invalid",
+   "cut": "cut/date=2001-01-03",
+   "patch": [
+    {
+     "op": "append_bytes",
+     "file": "cut/date=2001-01-03/example/data.json",
+     "bytes": " "
+    }
+   ],
+   "message": "file missing or changed"
+  },
+  {
+   "name": "row proof altered",
+   "expect": "invalid",
+   "proof": "proof.json",
+   "patch": [
+    {
+     "op": "set",
+     "file": "proof.json",
+     "pointer": [
+      "fila",
+      "value"
+     ],
+     "value": "999"
+    }
+   ],
+   "message": "no v2 seal contains"
+  },
+  {
+   "name": "sealed outside the key's validity",
+   "expect": "invalid",
+   "patch": [
+    {
+     "op": "set_line_field",
+     "file": "seals/chain.jsonl",
+     "line": 2,
+     "pointer": [
+      "sellado_en"
+     ],
+     "value": "2002-06-01T00:30:00+00:00"
+    }
+   ],
+   "message": "outside the validity"
+  },
+  {
+   "name": "seal removed from the middle of the chain",
+   "expect": "invalid",
+   "patch": [
+    {
+     "op": "delete_line",
+     "file": "seals/chain.jsonl",
+     "line": 1
+    }
+   ],
+   "message": "linked=False"
+  },
+  {
+   "name": "signature file missing",
+   "expect": "invalid",
+   "patch": [
+    {
+     "op": "delete_file",
+     "file": "seals/signatures/2001-01-03.json"
+    }
+   ],
+   "message": "signature file is missing"
+  },
+  {
+   "name": "unsigned seal after signing started",
+   "expect": "warning",
+   "patch": [
+    {
+     "op": "append_line",
+     "file": "seals/chain.jsonl",
+     "value": {
+      "fecha_utc": "2001-01-04",
+      "manifest_sha256": "59238bf38e8e73b5f5e9d3055065451272c57cb00b2639be8708492ae5b4c160",
+      "hash_dia_anterior": "d6d46f41f4132fc88a0b3512c5e0b24dcaa7ececd05ad6a028efafd6293c39b6",
+      "hash_dia": "8734ec4a7570acfe4dc7b6f0f7376f7640a38428186b54f733d08d3efaf69944",
+      "sellado_en": "2001-01-04T00:30:00+00:00"
+     }
+    }
+   ],
+   "message": "sealed without signature"
+  }
+ ]
+}

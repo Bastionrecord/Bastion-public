@@ -1,0 +1,44 @@
+{
+  "schema": "bastion.merkle.v2",
+  "corte": "2001-01-03T0000",
+  "fila": {
+    "schema": "bastion.evidencia.v2",
+    "corte": "2001-01-03T0000",
+    "motor": "control",
+    "record": "EXAMPLE-control-2",
+    "field": "example.value",
+    "field_class": "example",
+    "block_number": 1002,
+    "value": "20",
+    "evidence_origin": "test vector",
+    "level": "V2",
+    "evidence_id": "77d16e22495ae3b6ebfac58f8b1f6d4e1179281a9cf03536d20b7886f925a332"
+  },
+  "camino_motor": [
+    [
+      "R",
+      "1a641ea5685b6ec315818e5739e2004701b6cdd8e5448ea601f5852f56f89723"
+    ],
+    [
+      "R",
+      "ce6a56a820e37806770bb32e27fabb53a242daf2e85ce49c2718f60ffad3bfb9"
+    ],
+    [
+      "R",
+      "0a6448bf73de2390fced9c271c63f933ae5a7757e682ddcd64278e76f1a30834"
+    ]
+  ],
+  "motor": {
+    "motor": "control",
+    "filas": 5
+  },
+  "camino_biblioteca": [
+    [
+      "R",
+      "359a2c2a6e64495a634acf18d691c6c49f8daf76bfc3c2ee3041b7ba1f2da265"
+    ]
+  ],
+  "motores": 2,
+  "filas_total": 9,
+  "raiz_corte": "a36589030d0d529d6e88a20020b7e12b7c1b7812301825545e813abc2c49519b"
+}

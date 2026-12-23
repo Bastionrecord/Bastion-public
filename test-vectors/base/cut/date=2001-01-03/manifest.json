@@ -1,0 +1,15 @@
+{
+ "producto": "Bastion (test vectors)",
+ "archivos": [
+  {
+   "ruta": "example/data.json",
+   "bytes": 47,
+   "sha256": "407e31d9c90f52e18a19c1193b6ff30f4d89cc361b553ca12c70ff5aecbf6107"
+  },
+  {
+   "ruta": "v2/filas.jsonl",
+   "bytes": 3021,
+   "sha256": "796612217c3e63d33b90b3a3ce039a00d117be5aa58843b81159c8409cc42a77"
+  }
+ ]
+}
