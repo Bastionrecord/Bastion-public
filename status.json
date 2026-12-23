@@ -1,29 +1,29 @@
 {
   "library": "Bastion",
-  "date": "2026-12-23",
-  "delivery": "T+1 (each day's closing state, published one day later)",
+  "date": "2026-12-23T1200",
+  "delivery": "T+1 (each day's two cuts, at 00:15 and 12:15 UTC, published at the latest one day later)",
   "latest_seal": {
-    "date": "2026-12-23",
-    "day_hash": "3068fffecf0d60b416907469bff6606fa524e22eb4656cc1b270d7cbc9558004",
-    "manifest_sha256": "d193eefabbc716c16e77d65e6cfb4d485ed96aa09392be851dfbe1bd52ca3042",
-    "previous_day_hash": "a3a1e12c94009130db3d88159de01a220cbadf62a04c6d135e245960d91ff741",
-    "sealed_at": "2026-12-23T00:53:40.406285+00:00"
+    "date": "2026-12-23T1200",
+    "day_hash": "56e37fd9d8237eec8fb944642574f37c7ab69ce3830a33fc8d5e0d90f6ec2abb",
+    "manifest_sha256": "5a6d38e1723f32d13d0b90b060e5c229d5810f1f59e012bfc7e38a24d3e2acb2",
+    "previous_day_hash": "3068fffecf0d60b416907469bff6606fa524e22eb4656cc1b270d7cbc9558004",
+    "sealed_at": "2026-12-23T12:50:06.800676+00:00"
   },
-  "days_sealed": 17,
+  "days_sealed": 18,
   "first_day": "2026-12-08",
   "seal_version": 2,
-  "signed_seals": 2,
+  "signed_seals": 3,
   "latest_seal_v2": {
-    "merkle_root": "a642b7ae96718f483fec6a4bbc9691016bd0a3dc9f5b7b4da631d5f9e8e1af32",
-    "rows": 30767,
+    "merkle_root": "0ce9362e62013074eda6df8d31e42d6bdd0443f778561e57a52a085fc36d0d5e",
+    "rows": 31073,
     "engines": 15,
     "key_id": "6ff75b2c962ed3cf"
   },
   "bitcoin_anchors": {
-    "confirmed": 3,
-    "pending": 2
+    "confirmed": 5,
+    "pending": 1
   },
-  "networks_count": 17,
+  "networks_count": 18,
   "networks": [
     "Ethereum",
     "Arbitrum One",
@@ -41,9 +41,10 @@
     "World Chain",
     "Solana",
     "Sui",
+    "IOTA",
     "Bitcoin"
   ],
   "assets_count": 20,
   "contracts_count": 235,
-  "updated_at": "2026-12-23T00:53:55+00:00"
+  "updated_at": "2026-12-23T13:27:54+00:00"
 }
