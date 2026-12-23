@@ -1,0 +1,15 @@
+{
+  "v": 2,
+  "fecha_utc": "2026-12-23",
+  "manifest_sha256": "d193eefabbc716c16e77d65e6cfb4d485ed96aa09392be851dfbe1bd52ca3042",
+  "hash_dia_anterior": "a3a1e12c94009130db3d88159de01a220cbadf62a04c6d135e245960d91ff741",
+  "hash_dia": "3068fffecf0d60b416907469bff6606fa524e22eb4656cc1b270d7cbc9558004",
+  "merkle": {
+    "schema": "bastion.merkle.v2",
+    "raiz_corte": "a642b7ae96718f483fec6a4bbc9691016bd0a3dc9f5b7b4da631d5f9e8e1af32",
+    "filas": 30767,
+    "motores": 15
+  },
+  "key_id": "6ff75b2c962ed3cf",
+  "sellado_en": "2026-12-23T00:53:40.406285+00:00"
+}
