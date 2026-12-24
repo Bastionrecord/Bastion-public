@@ -1,26 +1,26 @@
 {
   "library": "Bastion",
-  "date": "2026-12-24",
+  "date": "2026-12-24T1200",
   "delivery": "T+1 (each day's two cuts, at 00:15 and 12:15 UTC, published at the latest one day later)",
   "latest_seal": {
-    "date": "2026-12-24",
-    "day_hash": "7be49b9cb6ae51d5069d5433e1fe2bea0b945ae3dfbad9ed268324d3b2761256",
-    "manifest_sha256": "aba40d0f79cd4b5b972305d9e9e73a34fe22fea51d3b7aa32d5f689ef1fdaf67",
-    "previous_day_hash": "56e37fd9d8237eec8fb944642574f37c7ab69ce3830a33fc8d5e0d90f6ec2abb",
-    "sealed_at": "2026-12-24T01:03:41.334375+00:00"
+    "date": "2026-12-24T1200",
+    "day_hash": "14c1d32e7e7dba1156a095ea3af5729f1c82f553c28b8ed59d0b39293f2dcfe0",
+    "manifest_sha256": "7a40da4533c0d8cd529a29805b540d0ee14c89eda034fdbd5102a9ae53cde380",
+    "previous_day_hash": "7be49b9cb6ae51d5069d5433e1fe2bea0b945ae3dfbad9ed268324d3b2761256",
+    "sealed_at": "2026-12-24T12:50:33.944718+00:00"
   },
-  "days_sealed": 19,
+  "days_sealed": 20,
   "first_day": "2026-12-08",
   "seal_version": 2,
-  "signed_seals": 4,
+  "signed_seals": 5,
   "latest_seal_v2": {
-    "merkle_root": "dc5d84ff780b1b8fd67e89c3f429020ea0f15a99b51dc97296bacc724f1e8807",
-    "rows": 31618,
-    "engines": 16,
+    "merkle_root": "b1746d737f24a722d90fdb40220e6e04bf631dbbcc873b91b44985901779face",
+    "rows": 31043,
+    "engines": 15,
     "key_id": "6ff75b2c962ed3cf"
   },
   "bitcoin_anchors": {
-    "confirmed": 6,
+    "confirmed": 7,
     "pending": 1
   },
   "networks_count": 18,
@@ -46,5 +46,5 @@
   ],
   "assets_count": 20,
   "contracts_count": 235,
-  "updated_at": "2026-12-24T01:25:22+00:00"
+  "updated_at": "2026-12-24T13:06:54+00:00"
 }
